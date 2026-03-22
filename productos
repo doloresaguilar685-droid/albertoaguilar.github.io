@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Catálogo de Productos - Mini Súper del Barrio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<img src="imagen/logo.png.jfif" class="logo">
+
+<h1>Mini Súper del Barrio - Catálogo</h1>
+
+<p class="slogan">Todo lo que necesitas, cerca de ti</p>
+
+</header>
+
+
+<main>
+
+<section class="seccion">
+
+<h2>Catálogo de Productos</h2>
+
+<p>Aquí puedes ver algunos de los productos que ofrecemos.</p>
+
+<div class="galeria">
+
+<img src="productos/imagen01.png.jfif" alt="Producto 1">
+<img src="productos/imagen02.png.jfif" alt="Producto 2">
+<img src="productos/imagen03.png.jfif" alt="Producto 3">
+<img src="productos/imagen04.png.jfif" alt="Producto 4">
+<img src="productos/imagen05.png.jfif" alt="Producto 5">
+<img src="productos/imagen06.png.jfif" alt="Producto 6">
+<img src="productos/imagen07.png.jfif" alt="Producto 7">
+<img src="productos/imagen08.png.jfif" alt="Producto 8">
+<img src="productos/imagen09.png.jfif" alt="Producto 9">
+<img src="productos/imagen10.png.jfif" alt="Producto 10">
+
+</div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+<p>📍 Colonia Manuel Andrade - Calle Onorio Sánchez Jiménez</p>
+
+<p>📧 abarrotes49@gmail.com</p>
+
+<p>📞 934 113 2144</p>
+
+<br>
+
+<p><b>© 2026 Mini Súper del Barrio | Todos los derechos reservados</b></p>
+
+</footer>
+
+</body>
+</html>
